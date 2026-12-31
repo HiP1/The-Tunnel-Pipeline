@@ -2,7 +2,13 @@
 <html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
-<title>The Tunnel Pipeline: What Gets Lost, What It Costs, and the Case for PARIA</title>
+<title>The Tunnel Pipeline: The PARIA Framework for AI Training Pipelines | Ivan Phan</title>
+<meta name="description" content="Five structural conditions for the judgement pipelines that train and evaluate AI, set out as the PARIA framework. Training Landscape, paper 3.">
+<link rel="canonical" href="https://hip1.github.io/The-Tunnel-Pipeline/the-tunnel-pipeline.html">
+<meta name="citation_title" content="The Tunnel Pipeline: What Gets Lost, What It Costs, and the Case for PARIA">
+<meta name="citation_author" content="Ivan Phan">
+<meta name="citation_publication_date" content="2026/04/27">
+<meta name="citation_pdf_url" content="https://hip1.github.io/The-Tunnel-Pipeline/the-tunnel-pipeline.pdf">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-VXS3WNXN0L"></script>
@@ -12,7 +18,6 @@
   gtag('js', new Date());
   gtag('config', 'G-VXS3WNXN0L');
 </script>
-<meta name="description" content="The Tunnel Pipeline — research paper by Ivan Phan (HiP). PARIA framework for AI training pipelines.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -1133,6 +1138,18 @@
   :root[data-theme="light"] body { color-scheme: light; }
 
 </style>
+<style>
+@media screen and (max-width: 700px) {
+  table { display: block; max-width: 100%; overflow-x: auto; }
+  pre { max-width: 100%; overflow-x: auto; }
+  p, li, td, a, :not(pre) > code { overflow-wrap: break-word; }
+  :not(pre) > code { white-space: normal !important; }
+  body { padding-top: 68px !important; }
+}
+.site-home { display: block; text-align: center; padding: 32px 16px; font: 16px/1.5 system-ui, sans-serif; }
+.site-home a { color: inherit; text-decoration: underline; }
+@media print { .site-home { display: none; } }
+</style>
 </head>
 <body>
 
@@ -2181,5 +2198,6 @@
   targets.forEach(t => io.observe(t));
 </script>
 
+<p class="site-home"><a href="https://hip1.github.io/">All papers by Ivan Phan (HiP)</a></p>
 </body>
 </html>
